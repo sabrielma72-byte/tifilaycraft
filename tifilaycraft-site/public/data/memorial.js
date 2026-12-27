@@ -4,7 +4,7 @@
 window.MEMORIAL_MEMBERS = [
   {
     "name": "The_Apple",
-    "avatar": ""C:\Users\sabri\OneDrive\Masaüstü\masaüstü\claude\claoude karakter\kırmızıelmaagziacik.png"",
+    "avatar": "",
     "tiktok": "https://www.tiktok.com/@the_apple.1"
   },
   {
